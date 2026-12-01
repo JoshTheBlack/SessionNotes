@@ -2,4 +2,6 @@ An elven ranger who was celebrating an orc he'd killed saving [[Shadowdale]] tha
 
 In [[Session 2]] he was the one I had open the creaky double doors, and in the fight afterward he pressed into the next room and cut down mercenaries one after another.
 
+In [[Session 3]] he dropped his bow for two short swords and cut down the last two skeletons. Afterward he took the [[Sword of Vengeance]] from the ghoul's sarcophagus.
+
 #player #elf #ranger

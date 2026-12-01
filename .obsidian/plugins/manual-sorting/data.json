@@ -83,13 +83,17 @@
       "Dalelands/Dalelands.md"
     ],
     "Dalelands/Campaign Log": [
+      "Dalelands/Campaign Log/Open Threads.md",
+      "Dalelands/Campaign Log/Session 3.m4a",
       "Dalelands/Campaign Log/Session 1 - To New Beginnings.md",
-      "Dalelands/Campaign Log/Session 2.md"
+      "Dalelands/Campaign Log/Session 2.md",
+      "Dalelands/Campaign Log/Session 3.md"
     ],
     "Dalelands/Factions": [
       "Dalelands/Factions/The Silverstars.md"
     ],
     "Dalelands/Locations": [
+      "Dalelands/Locations/The Stump Beneath the Creek.md",
       "Dalelands/Locations/Old Skull Inn.md",
       "Dalelands/Locations/The Broken Tower Bridge.md"
     ],
@@ -289,6 +293,9 @@
       "World/Gods/Torm.md"
     ],
     "World/Items": [
+      "World/Items/Potion of Healing.md",
+      "World/Items/Sarcophagus Red Gems.md",
+      "World/Items/Sword of Vengeance.md",
       "World/Items/Bracers of Defense.md",
       "World/Items/Circlet of Blasting.md",
       "World/Items/Helm of Telepathy.md",
@@ -314,6 +321,7 @@
       "World/Planes/Avernus.md"
     ],
     "World/Rules": [
+      "World/Rules/Spare the Dying.md",
       "World/Rules/Guiding Bolt.md",
       "World/Rules/Healing Word.md",
       "World/Rules/Sacred Flame.md"

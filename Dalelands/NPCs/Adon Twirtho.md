@@ -3,6 +3,9 @@
 ## Rescue
 In [[Session 2]], [[Brok Digginstone]] asked the man in the cell who he was, and he gave his name as Adon. We told him we had come to rescue him. After a brief conversation to verify he was who he said he was, we broke him out of his cell. [[Offsha Di'aylen]] caught up with us about then, and we left the two of them on the surface while we pressed on.
 
+## The Tomb
+In [[Session 3]] he came below with us. Skeletons struck him down from behind, and [[Warden Morn Ingwood]] used [[Spare the Dying]] to keep him with us. He walked into [[Shadowdale]] with us afterward.
+
 > [!info] Why he was taken
 > The Ruehs held him as part of some scheme to raise money, to help them press a campaign to reinstate their family name in [[Baldur's Gate]]. We don't have the details, but they did not harm him.
 

@@ -9,6 +9,7 @@ Welcome. These are the campaign notes of the table, written the way the characte
 
 - [[Session 1 - To New Beginnings]] — the first night
 - [[Session 2]] — a prisoner freed, and exiles from Baldur's Gate
+- [[Session 3]] — a sealed tomb beneath the creek
 
 ## [[Descent into Avernus]]
 *Ira Ferox's diary.* Five old thieves, a fallen city, an archdevil, and a very long way down. Baldur's Gate to Avernus and back, from 1st level through to the end.

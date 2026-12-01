@@ -11,6 +11,8 @@ He carries a chunk of pale quartz that glows with soft silver light when the moo
 **Enemies:** The Cult of [[Shar]], and Underdark things that crawl up from below: phase spiders, grimlocks.
 **Organization:** [[The Silverstars]], the militant arm of [[Selûne]]'s church.
 
+**Craft:** Herbalism kit. Brews [[Potion of Healing|healing potions]] from what the woods provide.
+
 > [!quote]- How I tell it
 > *Morn narrates in a low, watchful voice. Reverent and quiet, he talks in terms of light and shadow, flock and shepherd, wolves and owls. He doesn't trust a roof or a rich man, and he trusts his party more than he lets on.*
 

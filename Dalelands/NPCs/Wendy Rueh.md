@@ -7,6 +7,9 @@ Sister of [[Mardon Rueh]], and, as far as I can tell, a priest of [[Oghma]]. She
 - While we tried to pry information from her, she muttered, "We aren't devil worshippers." Nobody had accused her.
 - Wears the faith of [[Oghma]], the Binder, god of knowledge.
 - In the fight, her brother kept telling her to stay out of it. She kept saying "but I can help" and following along, healing [[Warden Morn Ingwood]] after a blade had put him down. A healer who helps a stranger in the middle of a brawl is hard to hate.
+- Wanted to see the lower level that frightened the mercenaries, but not by herself.
+- Was cut by skeletons in the tomb in [[Session 3]]. I believe she had no healing left after the fight above.
+- Came back to [[Shadowdale]] with us.
 
 > [!info]- Her god
 > Followers of [[Oghma]] are told to gather, preserve and spread knowledge, to oppose liars and trickery, and never to harm a singer or bard, so [[Brok Digginstone]] may have a friend here.
