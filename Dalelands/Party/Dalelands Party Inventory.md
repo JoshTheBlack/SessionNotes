@@ -22,13 +22,14 @@ The party's shared treasure and gear as of the end of [[Session 4]]. Sections I 
 ## V. Provenance
 Where the things we still hold came from.
 
-| Item | Found | By | Session |
+| Session | Item | Found | By |
 |---|---|---|---|
-| Potion of Climbing, Scroll of See Invisibility | A storeroom below [[The Broken Tower Bridge]] | [[Brok Digginstone]] | [[Session 1 - To New Beginnings\|Session 1]] |
-| 2 red gems | Two ruined sarcophagi beneath the creek | [[Teager]], [[Brok Digginstone]] | [[Session 3]] |
-| Netherese iron fragment | The [[Barrow Stones]] | [[Brok Digginstone]] | [[Session 4]] |
-| 9 GP, 3 shortbows, 2 shortswords, 1 longsword, 1 chain shirt | The ambushers' bodies | The party | [[Session 4]] |
-| Iron key, map | The ambushers' bodies | The party | [[Session 4]] |
+| [[Session 1 - To New Beginnings\|Session 1]] | [[Potion of Climbing]] | A storeroom below [[The Broken Tower Bridge]] | [[Brok Digginstone]] |
+| [[Session 1 - To New Beginnings\|Session 1]] | [[Scroll of See Invisibility]] | A storeroom below [[The Broken Tower Bridge]] | [[Brok Digginstone]] |
+| [[Session 3]] | 2 [[Sarcophagus Red Gems\|red gems]] | Two ruined sarcophagi beneath the creek | [[Teager]], [[Brok Digginstone]] |
+| [[Session 4]] | [[Netherese Iron Fragment]] | The [[Barrow Stones]] | [[Brok Digginstone]] |
+| [[Session 4]] | 9 GP, 3 shortbows, 2 shortswords, 1 longsword, 1 chain shirt | The ambushers' bodies | The party |
+| [[Session 4]] | Iron key, map | The ambushers' bodies | The party |
 
 ## VI. History
 What we have had and no longer hold.
