@@ -9,6 +9,9 @@ He never came back down. We never saw how, but he crossed the creek on the surfa
 ## Session 3
 He went into the tomb with us. He rushed the ghoul and finished it, and cut down one of the skeletons that came at us from behind.
 
+## Session 4
+He took the last watch at our camp. He noticed the stench of necromancy before I did, and he helped me heal [[Geron Grim]] with his laying on of hands. He knows more of the [[Dead Three]] than I do, and of the rumors that cultists are gathering their cold iron relics. In the ambush he landed a crit on the leader of the men.
+
 > [!question] Open questions
 > - What does he make of [[Mardon Rueh]] and [[Wendy Rueh]], exiles from [[Baldur's Gate]] who fought beside us? A knight of [[Torm]] who calls strangers evildoers on sight will have opinions.
 

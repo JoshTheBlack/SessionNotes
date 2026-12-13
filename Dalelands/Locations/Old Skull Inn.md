@@ -1,5 +1,7 @@
 The inn in [[Shadowdale]] where [[Warden Morn Ingwood]] met his party. Morn sleeps on the roof.
 
+In [[Session 4]], [[Adon Twirtho|Adon]] and [[Rolf Twirtho|Rolf]] were reunited here, and [[Geron Grim]] staggered in from the storm to report the theft at the [[Barrow Stones]].
+
 > [!info]- Lore
 > The Old Skull Inn is a long-standing landmark of Shadowdale in the Forgotten Realms, a rumor mill the locals treat like a town hall.
 

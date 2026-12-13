@@ -11,6 +11,7 @@ A well-kept man of aristocratic bearing, met in the foyer of the far tower beyon
 - Told us there were valuables below, and that the mercenaries were too frightened of the lower level to go down.
 - When the skeletons came in [[Session 3]], he wrapped his arms around his sister and ducked, waiting for us to save them.
 - Came back to [[Shadowdale]] with us to answer for the kidnapping.
+- Was taken into custody by [[Dranis Vane]] in [[Session 4]].
 
 > [!info]- Where he comes from
 > The nobility of [[Baldur's Gate]] were collectively called the patriar families, the old aristocracy who sat alongside the merchants and mercenary captains who really ran the city. A fallen patriar family fleeing the city is not unusual.
@@ -18,6 +19,6 @@ A well-kept man of aristocratic bearing, met in the foyer of the far tower beyon
 > [!question] Open questions
 > - Which family spread the rumors, and were they true?
 > - Who among the nobles of [[Baldur's Gate]] wanted their name ruined, and why would a rumor of devil worship stick?
-> - We promised to ask the authorities for leniency. Which authorities, and will they listen?
+> - We asked [[Dranis Vane]] of the Shadowdale Watch for leniency. Will he listen?
 
 #npc #baldurs-gate #noble

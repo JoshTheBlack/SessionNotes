@@ -10,6 +10,7 @@ Sister of [[Mardon Rueh]], and, as far as I can tell, a priest of [[Oghma]]. She
 - Wanted to see the lower level that frightened the mercenaries, but not by herself.
 - Was cut by skeletons in the tomb in [[Session 3]]. I believe she had no healing left after the fight above.
 - Came back to [[Shadowdale]] with us.
+- Was taken into custody by [[Dranis Vane]] in [[Session 4]].
 
 > [!info]- Her god
 > Followers of [[Oghma]] are told to gather, preserve and spread knowledge, to oppose liars and trickery, and never to harm a singer or bard, so [[Brok Digginstone]] may have a friend here.
