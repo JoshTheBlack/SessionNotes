@@ -8,91 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ebdf06197bdefde5",
+            "id": "d5f5772bf1c3aebb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign Log/Mission 5 - Elturel's Descent.md",
+                "file": "Dalelands/Dalelands.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mission 5 - Elturel's Descent"
-            }
-          },
-          {
-            "id": "2cfba18e6a52af06",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign Log/Mission 7 - Where Demons are Created.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mission 7 - Where Demons are Created"
-            }
-          },
-          {
-            "id": "8f3604b96d0ffb59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign Log/Mission 5 - Elturel's Descent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mission 5 - Elturel's Descent"
-            }
-          },
-          {
-            "id": "16d36065efee523f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World/Planes/Avernus.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Avernus"
-            }
-          },
-          {
-            "id": "d0c2a39384000bd5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "25c141c94e1e58ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dalelands/Party/Brok Digginstone.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Brok Digginstone"
+              "title": "Dalelands"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -294,42 +223,44 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "25c141c94e1e58ba",
+  "active": "d5f5772bf1c3aebb",
   "lastOpenFiles": [
     "Dalelands/Party/Dalelands Party Inventory.md",
+    "Dalelands/Party/Warden Morn Ingwood.md",
+    "Dalelands/Party/Teager.md",
     "Dalelands/Party/Havelin Alderhilts.md",
+    "Dalelands/Party/Brok Digginstone.md",
+    "Dalelands/NPCs/The Iron Lord.md",
+    "Dalelands/NPCs/Rolf Twirtho.md",
+    "Dalelands/NPCs/Offsha Di'aylen.md",
     "Dalelands/NPCs/Mardon Rueh.md",
+    "Dalelands/NPCs/Wendy Rueh.md",
+    "Dalelands/NPCs/Geron Grim.md",
+    "Dalelands/NPCs/Dranis Vane.md",
     "Dalelands/NPCs/Adon Twirtho.md",
+    "Dalelands/Locations/Twisted Tower of Ashaba.md",
+    "Dalelands/Locations/Old Skull Inn.md",
+    "Dalelands/Locations/Barrow Stones.md",
+    "Dalelands/Campaign Log/Open Threads.md",
+    "Dalelands/Campaign Log/Session 4.md",
+    "World/People/Elminster.md",
+    "World/People",
+    "World/Places/Netheril.md",
+    "World/Items/Netherese Iron Fragment.md",
+    "World/Items/Cold Iron Reliquary.md",
+    "Dalelands/Campaign Log/Session 4 voices.m4a",
+    "Dalelands/Campaign Log/Session 4.m4a",
+    "Recording 20261208221718.m4a",
+    "Dalelands/Campaign Log/Session 3.md",
+    "World/Planes/Avernus.md",
+    "Recording 20261208201031.m4a",
+    "Recording 20261208200849.m4a",
+    "Recording 20261208200809.m4a",
+    "Recording 20261208200734.m4a",
     "Dalelands/Locations/The Stump Beneath the Creek.md",
     "Dalelands/Locations/The Broken Tower Bridge.md",
-    "Dalelands/Campaign Log/Open Threads.md",
-    "Dalelands/Campaign Log/Session 3.md",
     "Recording 20261124220802.m4a",
-    "Dalelands/Campaign Log/Session 2.md",
     "Recording 20261124195522.m4a",
-    "README.md",
-    "Dalelands/NPCs/Wendy Rueh.md",
-    "Dalelands/Factions/The Silverstars.md",
-    "Dalelands/NPCs/Offsha Di'aylen.md",
-    "Dalelands/Campaign Log/Session 1 - To New Beginnings.md",
-    "Untitled.base",
-    "Recording 20261110201008.m4a",
-    "World/Planes/Avernus.md",
-    "Recording 20261029151827.m4a",
-    "sedXPtepY",
-    "sedNMEb1p",
-    "World/Places/Shadowdale.md",
-    "World/Places/Deepingdale.md",
-    "World/Gods/Selûne.md",
-    "World/Rules/Sacred Flame.md",
-    "World/Items/Circlet of Blasting.md",
-    "World/Items/Helm of Telepathy.md",
-    "World/Items/Bracers of Defense.md",
-    "World/Items/Scroll of See Invisibility.md",
-    "World/Items/Potion of Climbing.md",
-    "Descent into Avernus/Party/==Umbra Contundens== Inventory.md",
-    "Descent into Avernus/NPCs/Laraelra Thundreth.md",
-    "World/Items",
     "Images/NPCs/Myrkul.jpg",
     "Images/NPCs/Bhaal.jpg",
     "Images/NPCs/Bane.jpg",
@@ -340,8 +271,6 @@
     "Images/Locations/Tantras crest.png",
     "Images/Locations/Shadowdale crest.png",
     "Images/Locations/Deepingdale.png",
-    "Descent into Avernus/Campaign Log/Act 5 - Escape from Avernus",
-    "Descent into Avernus/Campaign Log/Act 4 - Sword of Zariel",
     "Untitled.canvas",
     "Campaign Log/Untitled.canvas"
   ]

@@ -83,21 +83,29 @@
       "Dalelands/Dalelands.md"
     ],
     "Dalelands/Campaign Log": [
+      "Dalelands/Campaign Log/Session 4.m4a",
+      "Dalelands/Campaign Log/Session 4 voices.m4a",
       "Dalelands/Campaign Log/Open Threads.md",
       "Dalelands/Campaign Log/Session 3.m4a",
       "Dalelands/Campaign Log/Session 1 - To New Beginnings.md",
       "Dalelands/Campaign Log/Session 2.md",
-      "Dalelands/Campaign Log/Session 3.md"
+      "Dalelands/Campaign Log/Session 3.md",
+      "Dalelands/Campaign Log/Session 4.md"
     ],
     "Dalelands/Factions": [
       "Dalelands/Factions/The Silverstars.md"
     ],
     "Dalelands/Locations": [
+      "Dalelands/Locations/Barrow Stones.md",
+      "Dalelands/Locations/Twisted Tower of Ashaba.md",
       "Dalelands/Locations/The Stump Beneath the Creek.md",
       "Dalelands/Locations/Old Skull Inn.md",
       "Dalelands/Locations/The Broken Tower Bridge.md"
     ],
     "Dalelands/NPCs": [
+      "Dalelands/NPCs/Geron Grim.md",
+      "Dalelands/NPCs/The Iron Lord.md",
+      "Dalelands/NPCs/Dranis Vane.md",
       "Dalelands/NPCs/Mardon Rueh.md",
       "Dalelands/NPCs/Wendy Rueh.md",
       "Dalelands/NPCs/Adon Twirtho.md",
@@ -278,6 +286,7 @@
       "Descent into Avernus/Party/Zaleria Grimwood - Hannah.md"
     ],
     "World": [
+      "World/People",
       "World/Gods",
       "World/Items",
       "World/Planes",
@@ -293,6 +302,8 @@
       "World/Gods/Torm.md"
     ],
     "World/Items": [
+      "World/Items/Netherese Iron Fragment.md",
+      "World/Items/Cold Iron Reliquary.md",
       "World/Items/Potion of Healing.md",
       "World/Items/Sarcophagus Red Gems.md",
       "World/Items/Sword of Vengeance.md",
@@ -306,7 +317,11 @@
       "World/Items/Ring of Invisibility.md",
       "World/Items/Scroll of See Invisibility.md"
     ],
+    "World/People": [
+      "World/People/Elminster.md"
+    ],
     "World/Places": [
+      "World/Places/Netheril.md",
       "World/Places/Candlekeep.md",
       "World/Places/Cormanthor.md",
       "World/Places/Deepingdale.md",
